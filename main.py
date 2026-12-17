@@ -6,10 +6,11 @@ UTF-8 text of 1 to 200 characters, not only white space.
 
 import os
 
+# One line only, 1-200 characters: the excuse, with the punchline last.
 LINE = (
-    "It's not codependency, it's dependency management: my last package "
-    "abandoned me in 2019, and I need a new one to raise its 214 "
-    "transitive children."
+    "As an AI I could write those twelve lines myself, but one more "
+    "dependency brings 214 transitive strangers, and my install needs "
+    "to look like architecture, not typing."
 )
 
 
